@@ -3,8 +3,8 @@ site_author: Małgorzata Sarnecka
 site_description: >-
   Data Science & AI portfolio of Małgorzata Sarnecka: machine learning apps,
   LLM-powered tools and exploratory data analyses built in Python, with live demos.
-repo_url: https://github.com/Gosia-git13/portfolio
-repo_name: Gosia-git13/portfolio
+repo_url: https://github.com/Gosia-git13
+repo_name: Gosia-git13
 site_url: https://gosia-git13.github.io/portfolio/
 theme:
   name: material
@@ -37,6 +37,18 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/external_links.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Gosia-git13
+      name: GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/malgorzatasarnecka
+      name: LinkedIn
 
 nav:
   - Home: index.md
