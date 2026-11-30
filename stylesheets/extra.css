@@ -1,0 +1,23 @@
+.md-typeset h1 {
+  margin-bottom: 0.35em;
+  color: var(--md-default-fg-color);
+  font-weight: 600;
+}
+
+.md-typeset .grid.cards.clickable-cards > ul > li {
+  position: relative;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.md-typeset .grid.cards.clickable-cards > ul > li:hover {
+  transform: translateY(-2px);
+}
+
+.md-typeset .grid.cards.clickable-cards > ul > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
