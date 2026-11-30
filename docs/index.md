@@ -19,7 +19,7 @@ I build data analyses, machine learning models and interactive Streamlit apps in
     [Project page →](projects/feature_importance_analyzer/index.md)
     
 
--   **Halfmarathon Time Predictor**
+-   **Half-marathon Time Predictor**
 
     ---
 
