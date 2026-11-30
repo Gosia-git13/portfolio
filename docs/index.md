@@ -1,6 +1,8 @@
 # Hi, I'm Małgorzata
 
-I build data analyses, machine learning models and interactive Streamlit apps in Python. Before moving into data, I spent 15+ years in international business roles in EdTech and FinTech – so I understand the questions behind the data, and why clean, reliable data matters.
+I build data analyses, machine learning models and interactive Streamlit apps in Python. Before moving into data, I spent 15+ years in international business roles in EdTech and FinTech, so I understand the questions behind the data and why clean, reliable data matters.
+
+The projects below were built during the Data Science & AI programme at gotoit.pl, completed in 2026.
 
 ---
 
@@ -14,7 +16,7 @@ I build data analyses, machine learning models and interactive Streamlit apps in
 
     A Streamlit app that shows **which factors matter most** in your data.
 
-    `Python` · `PyCaret` · `scikit-learn` · `OpenAI API` · `Streamlit`
+    `PyCaret` · `OpenAI API` · `Streamlit`
 
     [Project page →](projects/feature_importance_analyzer/index.md)
     
@@ -25,7 +27,7 @@ I build data analyses, machine learning models and interactive Streamlit apps in
 
     A Streamlit app that estimates your **half-marathon finish time**.
 
-    `Python` · `PyCaret` · `OpenAI API` · `Langfuse` · `DigitalOcean`
+    `PyCaret` · `OpenAI API` · `Langfuse`
 
     [Project page →](projects/halfmarathon_time_predictor/index.md)
 
