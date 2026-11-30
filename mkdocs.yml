@@ -1,0 +1,49 @@
+site_name: Malgorzata Sarnecka | Portfolio
+site_author: Małgorzata Sarnecka
+site_description: >-
+  Portfolio of my projects completed during Data Science and AI course
+repo_url: https://github.com/Gosia-git13/portfolio
+repo_name: Gosia-git13/portfolio
+site_url: https://gosia-git13.github.io/portfolio/
+theme:
+  name: material
+  favicon: assets/favicon.svg
+  icon:
+    logo: material/creation
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: blue grey
+      accent: cyan
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - ML Apps:
+      - "Feature Importance Analyzer": projects/feature_importance_analyzer/index.md
+      - "Half-marathon Time Predictor [PL]": projects/halfmarathon_time_predictor/index.md
+      - "Audio Notes Tool [PL]": projects/audio_notes/index.md
+      # - "Friends Finder": projects/friends_finder/index.md
+  - Exploratory Data Analysis (EDA):
+      - "Welcome Survey EDA": projects/welcome_survey_eda/index.md
+      - "Iris EDA [PL]": projects/iris_eda/index.md
+      # - "Titanic EDA": projects/titanic_eda/index.md
