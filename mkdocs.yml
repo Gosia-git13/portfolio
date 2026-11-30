@@ -1,12 +1,14 @@
 site_name: Malgorzata Sarnecka | Portfolio
 site_author: Małgorzata Sarnecka
 site_description: >-
-  Portfolio of my projects completed during Data Science and AI course
+  Data Science & AI portfolio of Małgorzata Sarnecka: machine learning apps,
+  LLM-powered tools and exploratory data analyses built in Python, with live demos.
 repo_url: https://github.com/Gosia-git13/portfolio
 repo_name: Gosia-git13/portfolio
 site_url: https://gosia-git13.github.io/portfolio/
 theme:
   name: material
+  custom_dir: overrides
   favicon: assets/favicon.svg
   icon:
     logo: material/creation
