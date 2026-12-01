@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Hi, I'm Małgorzata (Gosia)
 
 I build data analyses, machine learning models and interactive Streamlit apps in Python. Before moving into data, I spent 15+ years in international business roles in EdTech and FinTech, so I understand the questions behind the data and why clean, reliable data matters.
@@ -10,26 +15,21 @@ The projects below were built during the Data Science & AI programme at gotoit.p
 
 <div class="grid cards clickable-cards" markdown>
 
--   **Feature Importance Analyzer**
+-   **[Feature Importance Analyzer](projects/feature_importance_analyzer/index.md)**
 
     ---
 
     A Streamlit app that shows **which factors matter most** in your data.
 
     `PyCaret` · `OpenAI API` · `Streamlit`
-
-    [Project page →](projects/feature_importance_analyzer/index.md)
     
-
--   **Half-marathon Time Predictor**
+-   **[Half-marathon Time Predictor](projects/halfmarathon_time_predictor/index.md)**
 
     ---
 
     A Streamlit app that estimates your **half-marathon finish time**.
 
     `PyCaret` · `OpenAI API` · `Langfuse`
-
-    [Project page →](projects/halfmarathon_time_predictor/index.md)
 
 </div>
 
