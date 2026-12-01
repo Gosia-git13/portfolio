@@ -21,3 +21,47 @@
   position: absolute;
   inset: 0;
 }
+
+/* Hide the section title in the left sidebar – it repeats the active tab */
+@media screen and (min-width: 76.25em) {
+  .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link {
+    display: none;
+  }
+}
+
+/* Home page: keep the (empty) left sidebar space so the layout doesn't jump */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary[hidden] {
+    display: block;
+    visibility: hidden;
+  }
+}
+
+/* Link colour across the whole site (content, TOC, sidebar) */
+[data-md-color-scheme="slate"][data-md-color-primary="blue-grey"] {
+  --md-typeset-a-color: #4dd0e1;
+}
+
+/* Active page in the left sidebar: white, bold, with an accent bar (desktop only) */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__link--active {
+    color: #ffffff;
+    font-weight: 700;
+    border-left: 3px solid var(--md-typeset-a-color);
+    padding-left: 0.5rem;
+    margin-left: -0.6rem;
+  }
+}
+
+/* Card hover: keep the border and highlight it in the link colour */
+.md-typeset .grid.cards.clickable-cards > ul > li:hover {
+  border-color: var(--md-typeset-a-color);
+}
+
+/* Site title in the header works as a home link: same hover effect as the logo */
+.md-header__title[data-home-link] {
+  transition: opacity 0.25s;
+}
+.md-header__title[data-home-link]:hover {
+  opacity: 0.7;
+}
