@@ -2,7 +2,7 @@
 
 ## Overview
 
-What affected survival on the Titanic? This EDA explores data on **1,309 passengers** to find which factors – sex, ticket class, age, family size, fare and port of embarkation – were associated with a higher chance of survival. The analysis covers data quality checks, handling missing values (e.g. imputing age by ticket class) and univariate and multivariate analysis.
+**What affected survival on the Titanic?** This EDA explores data on **1,309 passengers** to find which factors – sex, ticket class, age, family size, fare and port of embarkation – were associated with a higher chance of survival. The analysis covers data quality checks, handling missing values (e.g. imputing age by ticket class) and univariate and multivariate analysis.
 
 **Key findings:**
 
