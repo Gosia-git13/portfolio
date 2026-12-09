@@ -64,4 +64,4 @@ nav:
   - Exploratory Data Analysis (EDA):
       - "Welcome Survey EDA": projects/welcome_survey_eda/index.md
       - "Iris EDA [PL]": projects/iris_eda/index.md
-      # - "Titanic EDA": projects/titanic_eda/index.md
+      - "Titanic EDA": projects/titanic_eda/index.md
