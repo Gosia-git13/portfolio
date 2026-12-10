@@ -58,7 +58,7 @@ nav:
   - Home: index.md
   - ML & AI Apps:
       - "Feature Importance Analyzer": projects/feature_importance_analyzer/index.md
-      - "Half-marathon Time Predictor [PL]": projects/halfmarathon_time_predictor/index.md
+      - "Half-marathon Time Predictor": projects/halfmarathon_time_predictor/index.md
       - "Audio Notes Tool [PL]": projects/audio_notes/index.md
       # - "Friends Finder": projects/friends_finder/index.md
   - Exploratory Data Analysis (EDA):

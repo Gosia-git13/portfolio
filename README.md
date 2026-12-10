@@ -9,10 +9,11 @@ The site presents machine learning apps, LLM-powered tools and exploratory data 
 | Project | Type | Key tools |
 |---|---|---|
 | [Feature Importance Analyzer](https://gosia-git13.github.io/portfolio/projects/feature_importance_analyzer/) | ML app | PyCaret, OpenAI API, Streamlit |
-| [Half-marathon Time Predictor](https://gosia-git13.github.io/portfolio/projects/halfmarathon_time_predictor/) [PL] | ML app | PyCaret, OpenAI API, Langfuse, Streamlit |
+| [Half-marathon Time Predictor](https://gosia-git13.github.io/portfolio/projects/halfmarathon_time_predictor/) | ML app | PyCaret, OpenAI API, Langfuse, Streamlit |
 | [Audio Notes Tool](https://gosia-git13.github.io/portfolio/projects/audio_notes/) [PL] | AI app | OpenAI API, Qdrant, Streamlit |
 | [Welcome Survey EDA](https://gosia-git13.github.io/portfolio/projects/welcome_survey_eda/) | EDA | pandas, Plotly, Streamlit |
 | [Iris EDA](https://gosia-git13.github.io/portfolio/projects/iris_eda/) [PL] | EDA | pandas, seaborn, Jupyter |
+| [Titanic EDA](https://gosia-git13.github.io/portfolio/projects/titanic_eda/) | EDA + data cleaning | pandas, seaborn, Jupyter |
 
 `[PL]` marks projects whose app or notebook is in Polish.
 

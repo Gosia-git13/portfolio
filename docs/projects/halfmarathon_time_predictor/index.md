@@ -2,7 +2,7 @@
 
 ## Overview
 
-A Streamlit app that estimates your **half-marathon finish time**. Describe yourself in your own words, e.g. *"I'm a 35-year-old woman and I run 5 km in 27 minutes"*. An LLM (OpenAI) extracts your gender, age and 5 km time, and a machine learning model trained on almost 18,000 results from the Wrocław Half Marathon (2023–2024) predicts your finish time. The typical error is about 5 minutes. LLM calls are monitored with Langfuse. (Note: The app interface is in Polish.)
+A Streamlit app that estimates your **half-marathon finish time**. Describe yourself in your own words, e.g. *"I'm a 35-year-old woman and I run 5 km in 27 minutes"*. An LLM (OpenAI) extracts your gender, age and 5 km time, and a machine learning model trained on almost 18,000 results from the Wrocław Half Marathon (2023–2024) predicts your finish time. The typical error is about 5 minutes. LLM calls are monitored with Langfuse.
 
 **Tech:** Python, pandas, PyCaret, scikit-learn, Streamlit, OpenAI API, Langfuse
 
