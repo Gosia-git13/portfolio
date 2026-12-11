@@ -60,7 +60,7 @@ nav:
       - "Feature Importance Analyzer": projects/feature-importance-analyzer/index.md
       - "Half-marathon Time Predictor": projects/halfmarathon-time-predictor/index.md
       - "Voice Notes Search [PL]": projects/voice-notes-search/index.md
-      # - "Friends Finder": projects/friends_finder/index.md
+      # - "Find Similar Peers": projects/find-similar-peers/index.md
   - Exploratory Data Analysis (EDA):
       - "Welcome Survey EDA": projects/welcome-survey-eda/index.md
       - "Iris EDA [PL]": projects/iris-eda/index.md
