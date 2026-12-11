@@ -1,4 +1,4 @@
-# Audio Notes Tool
+# Voice Notes Search
 
 ## Overview
 
@@ -9,8 +9,8 @@ A Streamlit app for **voice notes with semantic search**. Record a note in the b
 
 **Tech:** Python, OpenAI API (Whisper, embeddings), Qdrant, Streamlit, Streamlit Community Cloud
 
-[Live demo](https://app-audio-notatki.streamlit.app){ .md-button .md-button--primary target=_blank }
-[Source code](https://github.com/Gosia-git13/APP_Audio_Notatki){ .md-button target=_blank }
+[Live demo](https://voice-notes-search.streamlit.app/){ .md-button .md-button--primary target=_blank }
+[Source code](https://github.com/Gosia-git13/voice-notes-search){ .md-button target=_blank }
 
 ## Screenshots
 

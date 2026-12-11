@@ -12,14 +12,14 @@
 
 **Tech:** Python, pandas, NumPy, Matplotlib, seaborn, Jupyter Notebook
 
-<a href="titanic_slides.slides.html" class="md-button md-button--primary" target="_blank">View slides</a>
+<a href="titanic-slides.html" class="md-button md-button--primary" target="_blank">View slides</a>
 <a href="titanic.ipynb" class="md-button" download>Download notebook</a>
 
 ## Report
 
 <iframe
     id="content"
-    src="titanic_article.html"
+    src="titanic-article.html"
     width="100%"
     style="border:1px solid black;overflow:hidden;"
 ></iframe>

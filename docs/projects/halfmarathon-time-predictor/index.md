@@ -17,7 +17,7 @@ backed up Spaces with a boto3 script, moved the production model into the reposi
 and added a `host` field to Langfuse metadata to tell local and cloud traffic apart.
 The DigitalOcean version is preserved under the git tag `digitalocean-final`.
 
-[Live demo](https://halfmarathonpredictortool.streamlit.app/){ .md-button .md-button--primary target=_blank }
+[Live demo](https://halfmarathon-time-predictor.streamlit.app/){ .md-button .md-button--primary target=_blank }
 [Source code](https://github.com/Gosia-git13/Halfmarathon_Predictor_App){ .md-button target=_blank }
 
 ## Screenshots

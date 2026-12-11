@@ -57,11 +57,11 @@ extra:
 nav:
   - Home: index.md
   - ML & AI Apps:
-      - "Feature Importance Analyzer": projects/feature_importance_analyzer/index.md
-      - "Half-marathon Time Predictor": projects/halfmarathon_time_predictor/index.md
-      - "Audio Notes Tool [PL]": projects/audio_notes/index.md
+      - "Feature Importance Analyzer": projects/feature-importance-analyzer/index.md
+      - "Half-marathon Time Predictor": projects/halfmarathon-time-predictor/index.md
+      - "Voice Notes Search [PL]": projects/voice-notes-search/index.md
       # - "Friends Finder": projects/friends_finder/index.md
   - Exploratory Data Analysis (EDA):
-      - "Welcome Survey EDA": projects/welcome_survey_eda/index.md
-      - "Iris EDA [PL]": projects/iris_eda/index.md
-      - "Titanic EDA": projects/titanic_eda/index.md
+      - "Welcome Survey EDA": projects/welcome-survey-eda/index.md
+      - "Iris EDA [PL]": projects/iris-eda/index.md
+      - "Titanic EDA": projects/titanic-eda/index.md

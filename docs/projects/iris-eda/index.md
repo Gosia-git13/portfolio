@@ -6,14 +6,14 @@ An in-depth Exploratory Data Analysis of the Iris dataset — a classic benchmar
 
 **Tech:** Python, pandas, NumPy, Matplotlib, seaborn, Jupyter Notebook
 
-<a href="iris_slides.html" class="md-button md-button--primary" target="_blank">View slides</a>
+<a href="iris-slides.html" class="md-button md-button--primary" target="_blank">View slides</a>
 <a href="iris.ipynb" class="md-button" download>Download notebook</a>
 
 ## Report
 
 <iframe
     id="content"
-    src="iris.html"
+    src="iris-article.html"
     width="100%"
     style="border:1px solid black;overflow:hidden;"
 ></iframe>

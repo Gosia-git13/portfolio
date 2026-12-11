@@ -15,7 +15,7 @@ The projects below were built during the Data Science & AI programme at gotoit.p
 
 <div class="grid cards clickable-cards" markdown>
 
--   **[Feature Importance Analyzer](projects/feature_importance_analyzer/index.md)**
+-   **[Feature Importance Analyzer](projects/feature-importance-analyzer/index.md)**
 
     ---
 
@@ -23,7 +23,7 @@ The projects below were built during the Data Science & AI programme at gotoit.p
 
     `PyCaret` · `OpenAI API` · `Streamlit`
     
--   **[Half-marathon Time Predictor](projects/halfmarathon_time_predictor/index.md)**
+-   **[Half-marathon Time Predictor](projects/halfmarathon-time-predictor/index.md)**
 
     ---
 

@@ -6,8 +6,8 @@ A Streamlit app that shows **which factors matter most** in your data. Upload a 
 
 **Tech:** Python, pandas, PyCaret, scikit-learn, Streamlit, OpenAI API, Streamlit Community Cloud
 
-[Live demo](https://feature-importance-analyzer-app-pc3epkqfuealnwxfm7i33v.streamlit.app){ .md-button .md-button--primary target=_blank }
-[Source code](https://github.com/Gosia-git13/feature-importance-analyzer-app){ .md-button target=_blank }
+[Live demo](https://feature-importance-analyzer.streamlit.app){ .md-button .md-button--primary target=_blank }
+[Source code](https://github.com/Gosia-git13/feature-importance-analyzer){ .md-button target=_blank }
 
 ## Screenshots
 
