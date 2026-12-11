@@ -12,11 +12,13 @@
         <meta name="author" content="Małgorzata Sarnecka">
       
       
-        <link rel="canonical" href="https://gosia-git13.github.io/portfolio/projects/titanic_eda/">
+        <link rel="canonical" href="https://gosia-git13.github.io/portfolio/projects/iris-eda/">
       
       
-        <link rel="prev" href="../iris_eda/">
+        <link rel="prev" href="../welcome-survey-eda/">
       
+      
+        <link rel="next" href="../titanic-eda/">
       
       
       <link rel="icon" href="../../assets/favicon.svg">
@@ -24,7 +26,7 @@
     
     
       
-        <title>Titanic EDA - Malgorzata Sarnecka | Portfolio</title>
+        <title>Iris EDA [PL] - Malgorzata Sarnecka | Portfolio</title>
       
     
     
@@ -59,9 +61,9 @@
     
     
     <meta property="og:type" content="website">
-  <meta property="og:title" content="Titanic EDA - Malgorzata Sarnecka | Portfolio">
+  <meta property="og:title" content="Iris EDA [PL] - Malgorzata Sarnecka | Portfolio">
   <meta property="og:description" content="Data Science & AI portfolio of Małgorzata Sarnecka: machine learning apps, LLM-powered tools and exploratory data analyses built in Python, with live demos.">
-  <meta property="og:url" content="https://gosia-git13.github.io/portfolio/projects/titanic_eda/">
+  <meta property="og:url" content="https://gosia-git13.github.io/portfolio/projects/iris-eda/">
   <meta property="og:image" content="https://gosia-git13.github.io/portfolio/assets/social_card.png?v=2026-12-09">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
@@ -86,7 +88,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#titanic-exploratory-data-analysis" class="md-skip">
+        <a href="#iris-dataset-exploratory-data-analysis" class="md-skip">
           Skip to content
         </a>
       
@@ -120,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Titanic EDA
+              Iris EDA [PL]
             
           </span>
         </div>
@@ -238,7 +240,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../feature_importance_analyzer/" class="md-tabs__link">
+        <a href="../feature-importance-analyzer/" class="md-tabs__link">
           
   
   
@@ -260,7 +262,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../welcome_survey_eda/" class="md-tabs__link">
+        <a href="../welcome-survey-eda/" class="md-tabs__link">
           
   
   
@@ -387,7 +389,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../feature_importance_analyzer/" class="md-nav__link">
+      <a href="../feature-importance-analyzer/" class="md-nav__link">
         
   
   
@@ -410,7 +412,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../halfmarathon_time_predictor/" class="md-nav__link">
+      <a href="../halfmarathon-time-predictor/" class="md-nav__link">
         
   
   
@@ -433,12 +435,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../audio_notes/" class="md-nav__link">
+      <a href="../voice-notes-search/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Audio Notes Tool [PL]
+    Voice Notes Search [PL]
     
   </span>
   
@@ -509,35 +511,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../welcome_survey_eda/" class="md-nav__link">
+      <a href="../welcome-survey-eda/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     Welcome Survey EDA
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../iris_eda/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Iris EDA [PL]
     
   </span>
   
@@ -569,7 +548,7 @@
   
   
   <span class="md-ellipsis">
-    Titanic EDA
+    Iris EDA [PL]
     
   </span>
   
@@ -582,7 +561,7 @@
   
   
   <span class="md-ellipsis">
-    Titanic EDA
+    Iris EDA [PL]
     
   </span>
   
@@ -626,6 +605,29 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../titanic-eda/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Titanic EDA
+    
+  </span>
+  
+
+      </a>
     </li>
   
 
@@ -701,22 +703,16 @@
   
 
 
-<h1 id="titanic-exploratory-data-analysis">Titanic — Exploratory Data Analysis</h1>
+<h1 id="iris-dataset-exploratory-data-analysis">Iris Dataset — Exploratory Data Analysis</h1>
 <h2 id="overview">Overview</h2>
-<p><strong>What affected survival on the Titanic?</strong> This EDA explores data on <strong>1,309 passengers</strong> to find which factors – sex, ticket class, age, family size, fare and port of embarkation – were associated with a higher chance of survival. The analysis covers data quality checks, handling missing values (e.g. imputing age by ticket class) and univariate and multivariate analysis.</p>
-<p><strong>Key findings:</strong></p>
-<ul>
-<li><strong>Sex:</strong> women were far more likely to survive – 72.7% of women vs. 19.1% of men.</li>
-<li><strong>Ticket class:</strong> survival fell from 61.9% in 1st class to 25.5% in 3rd class.</li>
-<li><strong>Age:</strong> children aged 0–12 had the highest survival rate of all age groups (57.4%).</li>
-</ul>
+<p>An in-depth Exploratory Data Analysis of the Iris dataset — a classic benchmark in data science, statistics, and machine learning. This project walks through data quality assessment, univariate and multivariate analysis, and feature relationships. Delivered as a structured analytical report. (Note: The report itself is written in Polish.)</p>
 <p><strong>Tech:</strong> Python, pandas, NumPy, Matplotlib, seaborn, Jupyter Notebook</p>
-<p><a href="titanic_slides.slides.html" class="md-button md-button--primary" target="_blank">View slides</a>
-<a href="titanic.ipynb" class="md-button" download>Download notebook</a></p>
+<p><a href="iris-slides.html" class="md-button md-button--primary" target="_blank">View slides</a>
+<a href="iris.ipynb" class="md-button" download>Download notebook</a></p>
 <h2 id="report">Report</h2>
 <p><iframe
     id="content"
-    src="titanic_article.html"
+    src="iris-article.html"
     width="100%"
     style="border:1px solid black;overflow:hidden;"
 ></iframe></p>
